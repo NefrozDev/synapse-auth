@@ -57,7 +57,7 @@ PostgreSQL. AGENTS.md explains the setup.
 
 1. **GitHub**: create `nefrozdev/synapse-auth` and push `main`. Once CI passes it publishes
    `ghcr.io/nefrozdev/synapse-auth-api` and `synapse-auth-web`; make both packages public.
-2. **DNS** (Cloudflare): an `A` record `auth` to the VPS, DNS only, like `plano`.
+2. **DNS** (Cloudflare): an `A` record `auth` to the VPS, Proxied, like `plano`.
 3. **VPS**, as root. First create the Mailcow mailbox `noreply@synapseengineering.dev`: the API
    signs in to SMTP with it and sends as it (Mailcow refuses another sender), and it refuses to
    start in production while `SMTP_HOST`, `SMTP_USER` or `SMTP_PASSWORD` is empty.
@@ -72,9 +72,10 @@ PostgreSQL. AGENTS.md explains the setup.
    ```
 
    No Node on the VPS? Run `generate-secrets.mjs` locally and copy the values over.
-4. **Mailcow**: add `auth.synapseengineering.dev` to `ADDITIONAL_SAN`, apply it, wait for the
-   certificate, copy `deploy/mailcow-auth.conf` to `data/conf/nginx/auth.conf`, then `nginx -t`
-   and reload, as for Plano and Erudi.
+4. **Mailcow**: with the shared `data/conf/nginx/cloudflare/` files in place (Plano's README; no
+   `ADDITIONAL_SAN` entry, the vhost uses the Cloudflare Origin CA certificate), copy
+   `deploy/mailcow-auth.conf` to `data/conf/nginx/auth.conf`, then `nginx -t` and reload, as for
+   Plano and Erudi.
 5. **Backups**: add the cron line at the top of `deploy/backup.sh`.
 6. **Plano's accounts**, before deploying the Plano version that signs in here (its migration
    drops the password hashes): `sh deploy/import-plano-accounts.sh`. It keeps every id, name

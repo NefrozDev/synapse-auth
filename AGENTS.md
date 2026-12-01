@@ -107,8 +107,8 @@ deletion notices, and check their signatures against `/oidc/jwks`.
 
 - Target: the OVH VPS shared with Mailcow, Plano, Erudi and Semver Sage, at
   `auth.synapseengineering.dev`.
-  Its Cloudflare record is the owner's to set (DNS only). Never change DNS, the firewall,
-  Mailcow's ports or its certificate flow.
+  Its Cloudflare record is the owner's to set (proxied, zone in Full (strict)). Never change
+  DNS, the firewall, Mailcow's ports or its certificate flow.
 - CI (`.github/workflows/ci.yml`) checks both apps and, on `main` only, pushes
   `ghcr.io/nefrozdev/synapse-auth-api` and `synapse-auth-web`. Never build images on the VPS.
 - The identity database and role live in Plano's PostgreSQL (`deploy/create-database.sh`); the API
