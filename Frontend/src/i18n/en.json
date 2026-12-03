@@ -192,7 +192,7 @@
         "title": "User content",
         "ownership": "You keep all your rights to the content you create in the Services: lists, events, objectives, comments, decks, cards, pictures and messages.",
         "licence": "You grant Synapse Engineering, for as long as necessary to provide the Services, a non-exclusive, royalty-free, worldwide licence to host, reproduce, technically adapt and display that content, solely to operate the Services and to show it to the people you choose to share it with. This licence ends when the content or your account is deleted, subject to the next paragraph and to the retention period of backups.",
-        "publication": "In Erudi, publishing a deck makes it available to every user, who may view it, practise with it and copy it into their own decks; your username appears as its author. You authorise each user to use the copy they made for personal purposes. That copy belongs to them and remains after the deck is unpublished or your account is deleted.",
+        "publication": "In Erudi, publishing a deck makes it available to every user, who may view it, practise with it and copy it into their own decks; your username appears as its author. You authorise each user to use the copy they made for personal purposes. That copy belongs to them and remains after the deck is unpublished or your account is deleted. Each user may also suggest a correction of a card: you see its text and their username, and accept it, the card then taking that text, or refuse it.",
         "warranty": "You warrant that you hold the rights needed for the content you share or publish, and that this content complies with the Terms. You alone are responsible for it.",
         "noReview": "Synapse Engineering does not review user content in advance and does not guarantee its accuracy. In particular, you should check the answers in public decks before learning them."
       },
@@ -264,7 +264,7 @@
         "list": {
           "account": "Synapse account: first name, last name, username, e-mail address, language, date of acceptance of the Terms, and password, kept only as a hash (scrypt) from which it cannot be recovered; technical identifiers of your sessions and of the apps you have signed in to.",
           "plano": "Plano: first name, last name, username and e-mail address, copied from the Synapse account at each sign-in; language; profile picture if you add one; the content you create (lists, calendar, objectives, groups, friends, comments) and notifications.",
-          "erudi": "Erudi: username and e-mail address, copied from the Synapse account at each sign-in; language; decks, cards, answers and their dates, needed to schedule revisions; publications, test scores, reports and the counters behind badges. Your device's time zone is sent with each request so that revisions follow your day; it is not stored.",
+          "erudi": "Erudi: username and e-mail address, copied from the Synapse account at each sign-in; language; decks, cards, answers and their dates, needed to schedule revisions; publications, test scores, reports, suggested corrections and the counters behind badges. Your device's time zone is sent with each request so that revisions follow your day; it is not stored.",
           "semverSage": "Semver Sage: the questions you ask and the versions you choose, processed while the answer is produced and then discarded; if you sign in, your identifier and username, for the duration of the session. A package.json file you select is read in your browser and is not sent: only the versions detected in it accompany your question.",
           "portfolio": "Synapse Engineering website: if you sign in, your username, name and e-mail address, kept in your browser until the sign-in expires and used to fill in the contact form, which you can still change; if you use the contact form, your name, your message and, if you provide them, your e-mail address and phone number, together with a hash of your IP address used to limit abuse.",
           "technical": "Technical data: your IP address is used in memory, for one minute, to limit sign-in attempts and abusive requests; it is not stored with your account."
@@ -287,7 +287,7 @@
       "recipients": {
         "title": "Recipients",
         "apps": "When you sign in to an app, the Synapse account passes it, as needed, your identifier, first and last name, username, e-mail address and language. All these apps are published by Synapse Engineering.",
-        "users": "Other users only see what you choose to share. In Plano, the people you share with (friends, members of your groups, people invited to a list or an objective) see your first and last name, username and picture, and the shared content. In Erudi, published decks and your username are visible to everyone. Your e-mail address is never shown to other users.",
+        "users": "Other users only see what you choose to share. In Plano, the people you share with (friends, members of your groups, people invited to a list or an objective) see your first and last name, username and picture, and the shared content. In Erudi, published decks and your username are visible to everyone; a correction you suggest and your username are visible to the deck's author only. Your e-mail address is never shown to other users.",
         "processors": "Synapse Engineering uses the following providers, bound by a contract complying with Article 28 GDPR:",
         "list": {
           "ovh": "OVH SAS (France), on a server located in the United Kingdom: hosting of the Synapse account, Plano, Erudi and Semver Sage, of their databases and backups, and of the mail server that sends the account's e-mails;",
@@ -309,6 +309,7 @@
           "sessions": "sessions of the Synapse account and of the apps: 30 days at most; sign-in in progress: one hour at most; password reset link: 30 minutes;",
           "questions": "questions asked to Semver Sage: while the answer is produced;",
           "copies": "copies of Erudi's public decks: kept by the user who made them, in their own account;",
+          "suggestions": "corrections suggested in Erudi: until the deck's author accepts or refuses them, or the card is deleted;",
           "notices": "deletion notices sent to the apps: until they are received, and 14 days at most;",
           "contact": "contact form messages: as long as needed to handle the request and follow up on the exchange, and at most three years after they were sent;",
           "ip": "IP address used to limit abuse: one minute;",
@@ -335,7 +336,7 @@
       },
       "deletion": {
         "title": "Deleting your account",
-        "how": "You may delete your account at any time from the \"My account\" page, confirming with your password. The account is erased at once, all your sessions end, and each app is notified so that it erases the data it holds about you: in Plano, your lists, objectives, groups you created, calendar, friends and notifications, your name disappearing from what you shared; in Erudi, your decks, cards, progress, publications, scores, counters and reports; in Semver Sage, your sessions.",
+        "how": "You may delete your account at any time from the \"My account\" page, confirming with your password. The account is erased at once, all your sessions end, and each app is notified so that it erases the data it holds about you: in Plano, your lists, objectives, groups you created, calendar, friends and notifications, your name disappearing from what you shared; in Erudi, your decks, cards, progress, publications, scores, counters, reports and suggested corrections; in Semver Sage, your sessions.",
         "backups": "Erased data disappears from backups at most 14 days after the deletion."
       },
       "rights": {

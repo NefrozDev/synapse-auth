@@ -139,7 +139,7 @@ export const TERMS_PARTS: readonly TermsPart[] = [
       {
         id: 'retention',
         blocks: [
-          list('account', 'sessions', 'questions', 'copies', 'notices', 'contact', 'ip', 'backups'),
+          list('account', 'sessions', 'questions', 'copies', 'suggestions', 'notices', 'contact', 'ip', 'backups'),
           p('litigation'),
         ],
       },
