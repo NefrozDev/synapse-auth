@@ -192,7 +192,7 @@
         "title": "User content",
         "ownership": "You keep all your rights to the content you create in the Services: lists, events, objectives, comments, decks, cards, pictures and messages.",
         "licence": "You grant Synapse Engineering, for as long as necessary to provide the Services, a non-exclusive, royalty-free, worldwide licence to host, reproduce, technically adapt and display that content, solely to operate the Services and to show it to the people you choose to share it with. This licence ends when the content or your account is deleted, subject to the next paragraph and to the retention period of backups.",
-        "publication": "In Erudi, publishing a deck makes it available to every user, who may view it, practise with it and copy it into their own decks; your username appears as its author. You authorise each user to use the copy they made for personal purposes. That copy belongs to them and remains after the deck is unpublished or your account is deleted. Each user may also suggest a correction of a card: you see its text and their username, and accept it, the card then taking that text, or refuse it.",
+        "publication": "In Erudi, publishing a deck makes it available to every user, who may view it, practise with it and copy it into their own decks; your username appears as its author. You authorise each user to use the copy they made for personal purposes. That copy belongs to them and remains after the deck is unpublished or your account is deleted. While the deck is published, the text of the copied cards follows yours: your changes reach them and the user can only suggest corrections to you; a card you delete, or a deck you unpublish, stops being followed and becomes theirs to edit. Each user may suggest a correction of a card: you see its text and their username, and accept it, the card and its copies then taking that text, or refuse it.",
         "warranty": "You warrant that you hold the rights needed for the content you share or publish, and that this content complies with the Terms. You alone are responsible for it.",
         "noReview": "Synapse Engineering does not review user content in advance and does not guarantee its accuracy. In particular, you should check the answers in public decks before learning them."
       },
@@ -308,7 +308,7 @@
           "account": "Synapse account and app data: as long as the account exists; it is erased as soon as the account is deleted;",
           "sessions": "sessions of the Synapse account and of the apps: 30 days at most; sign-in in progress: one hour at most; password reset link: 30 minutes;",
           "questions": "questions asked to Semver Sage: while the answer is produced;",
-          "copies": "copies of Erudi's public decks: kept by the user who made them, in their own account;",
+          "copies": "copies of Erudi's public decks: kept by the user who made them, in their own account, linked to the original cards while these are published;",
           "suggestions": "corrections suggested in Erudi: until the deck's author accepts or refuses them, or the card is deleted;",
           "notices": "deletion notices sent to the apps: until they are received, and 14 days at most;",
           "contact": "contact form messages: as long as needed to handle the request and follow up on the exchange, and at most three years after they were sent;",
