@@ -266,7 +266,7 @@
           "plano": "Plano: first name, last name, username and e-mail address, copied from the Synapse account at each sign-in; language; profile picture if you add one; the content you create (lists, calendar, objectives, groups, friends, comments) and notifications.",
           "erudi": "Erudi: username and e-mail address, copied from the Synapse account at each sign-in; language; decks, cards, answers and their dates, needed to schedule revisions; publications, test scores, reports and the counters behind badges. Your device's time zone is sent with each request so that revisions follow your day; it is not stored.",
           "semverSage": "Semver Sage: the questions you ask and the versions you choose, processed while the answer is produced and then discarded; if you sign in, your identifier and username, for the duration of the session. A package.json file you select is read in your browser and is not sent: only the versions detected in it accompany your question.",
-          "portfolio": "Synapse Engineering website: if you sign in, your username, kept in your browser until the sign-in expires; if you use the contact form, your name, your message and, if you provide them, your e-mail address and phone number, together with a hash of your IP address used to limit abuse.",
+          "portfolio": "Synapse Engineering website: if you sign in, your username, name and e-mail address, kept in your browser until the sign-in expires and used to fill in the contact form, which you can still change; if you use the contact form, your name, your message and, if you provide them, your e-mail address and phone number, together with a hash of your IP address used to limit abuse.",
           "technical": "Technical data: your IP address is used in memory, for one minute, to limit sign-in attempts and abusive requests; it is not stored with your account."
         },
         "required": "Account data is necessary to enter into the contract: without it, the account cannot be created. The e-mail address and phone number on the contact form are optional.",
@@ -324,7 +324,7 @@
           "plano": "Plano: session cookie (30 days at most) and sign-in cookie (10 minutes); local storage of your language and of a copy of your data specific to your account, used for display;",
           "erudi": "Erudi: session cookie (30 days at most) and sign-in cookies (15 minutes at most); local storage of whether you have seen the introduction and of the sound chosen for answers;",
           "semverSage": "Semver Sage: session cookie if you sign in (30 days at most) and sign-in cookie (10 minutes);",
-          "portfolio": "Synapse Engineering website: local storage of the chosen language; session storage of the username and of the sign-in in progress, cleared when the tab is closed."
+          "portfolio": "Synapse Engineering website: local storage of the chosen language; session storage of the username, name and e-mail address and of the sign-in in progress, cleared when the tab is closed."
         },
         "control": "You can delete this data from your browser settings; you will then be signed out."
       },

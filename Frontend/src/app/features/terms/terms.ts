@@ -13,7 +13,7 @@ import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { take } from 'rxjs';
 
 /** Move it with any change to the `terms` texts. */
-export const TERMS_UPDATED_ON = '2026-11-24';
+export const TERMS_UPDATED_ON = '2026-12-03';
 export const CONTACT_EMAIL = 'contact@synapseengineering.dev';
 export const DATA_PROTECTION_AUTHORITY_URL = 'https://www.autoriteprotectiondonnees.be';
 export const CONSUMER_MEDIATION_URL = 'https://mediationconsommateur.be';

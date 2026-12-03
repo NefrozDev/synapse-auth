@@ -101,7 +101,7 @@ describe('Terms and SignedOut', () => {
     expect(textOf(host, 'h1')).toBe(
       "Conditions générales d'utilisation et politique de confidentialité",
     );
-    expect(textOf(host, 'header .subtitle')).toBe('Dernière mise à jour : 24 novembre 2026');
+    expect(textOf(host, 'header .subtitle')).toBe('Dernière mise à jour : 3 décembre 2026');
     expect(
       [...host.querySelectorAll('.terms__part-title')].map((h) => h.textContent?.trim()),
     ).toEqual(["1. Conditions générales d'utilisation", '2. Politique de confidentialité']);
@@ -215,7 +215,7 @@ describe('Terms and SignedOut', () => {
     const host = harness.routeNativeElement!;
 
     expect(textOf(host, 'h1')).toBe('Terms of use and privacy policy');
-    expect(textOf(host, 'header .subtitle')).toBe('Last updated: November 24, 2026');
+    expect(textOf(host, 'header .subtitle')).toBe('Last updated: December 3, 2026');
     expect(textOf(host, '#rights h3')).toBe('2.10 Your rights');
   });
 
